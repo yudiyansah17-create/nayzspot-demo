@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Kalkulator ROI | Nayz Spot Go</title>
+<meta name="description" content="Hitung rentang perkiraan omzet dan balik modal usaha Nayz Spot Go.">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Quicksand:wght@600;700&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#isi">Langsung ke isi</a>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="logo" href="index.html"><img src="assets/img/logo.webp" width="480" height="242" alt="Nayz Spot Go, ke beranda"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" class="menu" aria-label="Navigasi utama">
+      <a href="tentang.html">Tentang</a><a href="produk.html">Produk</a><a href="kemitraan.html">Kemitraan</a><a href="jaringan.html">Jaringan</a><a href="artikel.html">Artikel</a><a href="kontak.html">Kontak</a>
+    </nav>
+  </div>
+</header>
+<main id="isi"><section class="page-head"><div class="wrap"><h1>Kalkulator ROI</h1><p class="lead">Perkiraan omzet dan waktu balik modal. Ini rentang, bukan janji untung.</p></div></section>
+<section class="sec flush"><div class="wrap calc" data-margin="0.5334">
+  <form class="card" id="calc">
+    <div class="field"><label for="lokasi">Lokasi jualan</label><select id="lokasi"><option value="1.25">Kota besar</option><option value="1" selected>Kota sedang</option><option value="0.75">Kota kecil atau kabupaten</option></select></div>
+    <div class="field"><label for="paket">Paket</label><select id="paket"><option data-harga="3829500" data-omzet="2800000">Paket Cuan, Rp 3.829.500</option><option data-harga="10500000" data-omzet="6200000">Paket Juragan, Rp 10.500.000</option></select></div>
+    <div class="field"><label for="jam">Jam jualan per hari: <output id="jam-out" for="jam">4 jam</output></label><input id="jam" type="range" min="2" max="8" value="4"></div>
+  </form>
+  <div class="card result" aria-live="polite">
+    <h2>Perkiraan omzet per bulan</h2>
+    <p class="big" id="mid">-</p>
+    <p>Rentang <strong id="low">-</strong> sampai <strong id="high">-</strong></p>
+    <h2>Perkiraan balik modal</h2>
+    <p class="big" id="bep">-</p>
+    <a class="btn" href="kontak.html">Konsultasikan hasil ini</a>
+    <noscript><p>Kalkulator butuh JavaScript. Aktifkan dulu di browser, atau hubungi kami lewat WhatsApp.</p></noscript>
+  </div>
+</div>
+<div class="wrap prose"><h2>Cara menghitungnya</h2><p>Balik modal dihitung dari laba kotor, bukan omzet: harga jual Rp 5.000 per porsi dikurangi modal bahan dan kemasan Rp 2.333. Sewa tempat, gaji, transportasi, dan ongkos kirim belum dihitung, jadi hasil sebenarnya bisa lebih lama.</p></div></section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div><img class="foot-logo" src="assets/img/logo.webp" width="480" height="242" alt="Nayz Spot Go" loading="lazy"><p>Kemitraan bubur MPASI organik siap saji.</p></div>
+    <div><h2>Halaman</h2><ul><li><a href="tentang.html">Tentang</a></li><li><a href="produk.html">Produk</a></li><li><a href="kemitraan.html">Kemitraan</a></li><li><a href="jaringan.html">Jaringan</a></li><li><a href="artikel.html">Artikel</a></li><li><a href="kontak.html">Kontak</a></li><li><a href="kalkulator-roi.html">Kalkulator ROI</a></li></ul></div>
+    <div><h2>Hubungi kami</h2><ul><li><a href="https://wa.me/6285723619455?text=Halo%20Tim%20Nayz%20Spot%20Go%2C%20saya%20ingin%20tahu%20lebih%20lanjut%20soal%20kemitraan.">+62 857-2361-9455</a></li><li><a href="mailto:mitra.nayzfood@gmail.com">mitra.nayzfood@gmail.com</a></li><li>Komplek Pergudangan Taman Tekno 2 Blok L2 No. 35, Setu, BSD, Tangerang Selatan, Banten</li></ul></div>
+    <div><h2>Ikuti kami</h2><ul><li><a href="https://www.instagram.com/nayzspotofficial/" rel="noopener">Instagram</a></li><li><a href="https://www.tiktok.com/@nayzspotofficial/" rel="noopener">TikTok</a></li><li><a href="https://www.youtube.com/@nayzspotofficial" rel="noopener">YouTube</a></li><li><a href="https://www.facebook.com/MitraNayz" rel="noopener">Facebook</a></li></ul></div>
+  </div>
+  <p class="wrap copy">&copy; 2026 PT Mitra Kerja Nayz. Versi demo.</p>
+</footer>
+<a class="wa" href="https://wa.me/6285723619455?text=Halo%20Tim%20Nayz%20Spot%20Go%2C%20saya%20ingin%20tahu%20lebih%20lanjut%20soal%20kemitraan.">Chat WhatsApp</a></body>
+</html>
